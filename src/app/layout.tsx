@@ -46,7 +46,7 @@ const greatVibes = Great_Vibes({
 });
 
 export const metadata: Metadata = {
-  title: "សំរិទ្ធ រតនា ❤️ រាជ្យ ពៅរដ្ឋា",
+  title: "សំរិទ្ធ រតនា ❤️ រាជ្យ ពៅរដ្ឋា សូមចូលរួមពិធីមង្គលការនៅថ្ងៃទី ២៥ ខែកុម្ភៈ ឆ្នាំ ២០២៧។",
   description: "សូមចូលរួមពិធីមង្គលការនៅថ្ងៃទី ២៥ ខែកុម្ភៈ ឆ្នាំ ២០២៧។",
   icons: { icon: "/favicon.svg" },
   openGraph: {
