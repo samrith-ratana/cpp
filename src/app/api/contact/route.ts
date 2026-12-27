@@ -1,6 +1,10 @@
 import { metric } from "@vercel/functions";
 
 const maxBodyBytes = 8_192;
+const maxNameLength = 80;
+const maxNameBytes = 240;
+const maxMessageLength = 500;
+const maxMessageBytes = 1_500;
 
 type Outcome = "success" | "invalid" | "honeypot" | "configuration_error" | "telegram_error";
 
@@ -103,9 +107,11 @@ export async function POST(request: Request) {
 
   const byteLength = (value: string) => new TextEncoder().encode(value).length;
   if (
-    byteLength(name) > 100 ||
+    name.length > maxNameLength ||
+    byteLength(name) > maxNameBytes ||
     message.length === 0 ||
-    byteLength(message) > 1_000
+    message.length > maxMessageLength ||
+    byteLength(message) > maxMessageBytes
   ) {
     return respond(400, false, "Invalid fields", "invalid");
   }
