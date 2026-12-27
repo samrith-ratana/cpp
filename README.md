@@ -14,18 +14,11 @@ Open http://localhost:3000 to view the invitation.
 ## Checks
 
 ```bash
-npm test
 npm run lint
 npm run build
-npx tsc --noEmit
-npx tsc --noEmit -p worker/tsconfig.json
 ```
 
-## Telegram contact daemon
-
-Contact blessings are published to the `telegram-contact` Vercel Queue topic and delivered by the `telegram-sender` daemon in `iad1`. The daemon uses the project's `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` production environment variables. Keep both values server-side.
-
-The daemon starts with a production deployment. Preview deployments do not start it. On a Hobby team, one 1 GiB instance uses 1 GB-hour of the 420 GB-hour monthly quota for each hour it runs, so an always-on instance can reach that quota before the month ends.
+There is no test script configured in `package.json` yet.
 
 ## Invitation content
 

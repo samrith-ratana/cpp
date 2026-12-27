@@ -314,7 +314,7 @@ export default function WeddingInteractions() {
           if (!response.ok || !result.success) {
             showToast(
               response.status === 503
-                ? "មិនអាចទទួលសារជូនពរបានទេ។ សូមសាកម្តងទៀត។"
+                ? "សេវាផ្ញើសារមិនទាន់បានកំណត់ទេ។ សូមទាក់ទងម្ចាស់កម្មវិធី។"
                 : "មិនអាចផ្ញើសារជូនពរបានទេ។ សូមសាកម្តងទៀត។",
             );
             return;
@@ -322,7 +322,7 @@ export default function WeddingInteractions() {
 
           if (blessingName) blessingName.value = "";
           if (blessingMessage) blessingMessage.value = "";
-          showToast("សូមអរគុណ! សារជូនពររបស់អ្នកត្រូវបានទទួលហើយ។");
+          showToast("សូមអរគុណ! សារជូនពររបស់អ្នកត្រូវបានផ្ញើហើយ។");
         } catch (error) {
           console.error("Wedding blessing could not be sent.", error);
           showToast("មិនអាចផ្ញើសារជូនពរបានទេ។ សូមសាកម្តងទៀត។");

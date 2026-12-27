@@ -6,12 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "test": "node --experimental-strip-types --test src/app/api/contact/route.test.mjs worker/telegram.test.mjs"
+    "lint": "eslint"
   },
   "dependencies": {
     "@vercel/functions": "^4.0.8",
-    "@vercel/queue": "^0.12.1",
     "next": "16.5.3",
     "qrcode.react": "4.2.0",
     "react": "19.3.1",
