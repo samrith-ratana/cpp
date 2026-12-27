@@ -46,22 +46,22 @@ const greatVibes = Great_Vibes({
 });
 
 export const metadata: Metadata = {
-  title: "សំរិទ្ធ រតនា & រាជ្យ ពៅរដ្ឋា | The Wedding Celebration",
+  title: "សំរិទ្ធ រតនា ❤️ រាជ្យ ពៅរដ្ឋា",
   description:
     "លិខិតអញ្ជើញពិធីអាពាហ៍ពិពាហ៍ សំរិទ្ធ រតនា និង រាជ្យ ពៅរដ្ឋា ថ្ងៃទី ២៥ ខែកុម្ភៈ ឆ្នាំ ២០២៧។ Join Ratana and Rotha to celebrate their wedding on February 25, 2027.",
   icons: { icon: "/favicon.svg" },
   openGraph: {
     locale: "km_KH",
     alternateLocale: "en_US",
-    siteName: "Ratana & Rotha — The Wedding Celebration",
-    title: "សំរិទ្ធ រតនា & រាជ្យ ពៅរដ្ឋា | The Wedding Celebration",
+    siteName: "សំរិទ្ធ រតនា ❤️ រាជ្យ ពៅរដ្ឋា",
+    title: "សំរិទ្ធ រតនា ❤️ រាជ្យ ពៅរដ្ឋា",
     description:
       "សូមគោរពអញ្ជើញចូលរួមពិធីមង្គលការនៅថ្ងៃទី ២៥ ខែកុម្ភៈ ឆ្នាំ ២០២៧។ Join us on February 25, 2027.",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Ratana & Rotha | The Wedding Celebration",
+    title: "សំរិទ្ធ រតនា ❤️ រាជ្យ ពៅរដ្ឋា",
     description: "សូមចូលរួមពិធីមង្គលការនៅថ្ងៃទី ២៥ ខែកុម្ភៈ ឆ្នាំ ២០២៧។",
   },
 };
