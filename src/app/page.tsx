@@ -44,8 +44,7 @@ export default function Home() {
               />
               <div className="photo-ribbon" aria-hidden="true">
                 <span className="ribbon-names">
-                  <span className="ribbon-initials">រ&nbsp; រ</span>
-                  <span className="ribbon-full">រតនា&nbsp; ពៅរដ្ឋា</span>
+                  <span className="ribbon-full">រតនា ❤️ ពៅរដ្ឋា</span>
                 </span>
                 <small>PHOTO PLACEHOLDER · 25 FEB 2027</small>
               </div>
